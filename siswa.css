@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    margin: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.button-group {
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 8px 16px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.btn-green {
+    background-color: #4CAF50;
+}
+
+.btn-blue {
+    background-color: #2196F3;
+}
+
+.btn-red {
+    background-color: #f44336;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background: #f2f8f1;
+}
+
+tbody tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+table th {
+    background: #e6e6e6;
+}

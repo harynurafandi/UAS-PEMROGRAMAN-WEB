@@ -1,0 +1,128 @@
+/* BACKGROUND AESTHETIC */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #dff1ff, #ffe6f7, #e3ffe7);
+    background-size: 300% 300%;
+    animation: bgMove 10s ease infinite;
+    color: #2c3e50;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    background: rgba(255,255,255,0.55);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.6);
+    box-shadow: 0 4px 25px rgba(0,0,0,0.15);
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    margin: auto;
+    padding-bottom: 60px;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 0;
+    animation: fadeIn 1s ease-out;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-top: 8px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* STAT CARDS */
+.stats {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.stat-card {
+    width: 160px;
+    padding: 25px;
+    background: rgba(255,255,255,0.45);
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.7);
+    backdrop-filter: blur(12px);
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* SECTION TITLE */
+.section-title {
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 60px;
+    text-align: center;
+}
+
+/* MENU GRID */
+.menu-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.menu-grid a {
+    padding: 14px 28px;
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.8);
+    text-decoration: none;
+    font-weight: 500;
+    color: #2c3e50;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+    transition: all 0.25s ease-in-out;
+}
+
+.menu-grid a:hover {
+    transform: translateY(-6px) scale(1.05);
+    background: rgba(255,255,255,0.92);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    opacity: 0.8;
+    margin-top: 40px;
+}
